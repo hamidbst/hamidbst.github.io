@@ -1463,10 +1463,25 @@
 <h2>Data</h2>
 <p>I share updated datasets from my research so others can build on them:</p>
 <p class="rnote">Terms of use: the datasets are free to use for academic and other non-commercial research, provided you cite the paper they come from. For commercial use, please contact me. The data are provided as is, without warranty.</p>
-<div class="pub" id="intangible-capital">
-  <div class="t">Intangible capital for Compustat firms (1950–2025): four measures in one file</div>
-  <div class="meta">our replications of Peters–Taylor, Iqbal et al., Eisfeldt–Papanikolaou, and Ewens–Peters–Wang, from <em>The Rise of Red Equity</em> · updated as new Compustat data arrive · release 2026-10-21</div>
-  <div class="plinks"><a href="https://www.dropbox.com/scl/fi/kdviq5kwlnudaqn75hho4/intangible_capital_20261021.zip?rlkey=g3izht8g8gk5qkzbcv5umqhwm&dl=0">Download (CSV)</a> · <a href="https://www.dropbox.com/scl/fi/rsqhny3cgugenmglf2iq5/README_intangible_capital_20261021.pdf?rlkey=ms78kzx94rc1bx26t9gu5p1nb&dl=0">README: variables, methods, replication checks, comparisons</a></div>
+<div class="pub">
+  <div class="t">Intangible Liabilities: firm-level data (1995–2025)</div>
+  <div class="meta">from <em>Intangible Liabilities</em> (Management Science, 2026) · updated method, applied to all years; covers Compustat-linked 10-K filers (192,143 firm-years, 20,173 firms) · release November 2026</div>
+  <div class="plinks"><a href="data/intangible-liabilities-firm-level.xlsx">Download</a></div>
+  <div class="finding"><b>Quarterly data</b> from 10-Q filings (1995 onward) are available on request; please get in touch if you are interested.</div>
+  <details class="res"><summary>Original vs. updated results (high-minus-low IL portfolio)</summary>
+    <div class="rwrap">
+      <a href="figures/intangible-liabilities-premium.webp" target="_blank" rel="noopener" title="Open full size">
+        <img class="rfig" src="figures/intangible-liabilities-premium.webp" width="1000" height="900" loading="lazy"
+             alt="Bar chart: the intangible liabilities premium. High-minus-low IL portfolio, percent per year, for the original paper method (1996–2021), the updated method (1996–2021), and the updated method extended to August 2026: excess return 4.35 (t = 2.49), 4.54 (t = 2.41), 4.59 (t = 2.51); CAPM alpha 4.89 (2.57), 5.17 (2.41), 4.90 (2.36); FF3 alpha 5.47 (3.24), 5.92 (3.08), 6.04 (3.39); FF6 alpha 3.45 (2.72), 3.88 (2.64), 4.97 (3.37).">
+      </a>
+    </div>
+  </details>
+</div>
+<div class="pub">
+  <div class="t">Intangible Liabilities: sentence-based measures by theme (1995–2025)</div>
+  <div class="meta">new measures from the same 10-Ks (192,143 firm-years) · release December 2026</div>
+  <div class="plinks"><a href="data/intangible-liabilities-themes.xlsx">Download</a></div>
+  <div class="press">A companion to the firm-level data above. Instead of counting IL words, it counts IL sentences, with a few hand-checked changes to the dictionary. It splits IL into three themes (litigation, regulatory/government and other), and it adds new IL (sentences not in the firm's previous 10-K) and IL in the Risk Factors section. It predicts later securities class actions and government cases somewhat better than the word count. Please read the README sheet in the file before use.</div>
 </div>
 <div class="pub">
   <div class="t">Best Brands in the U.S. (2000–2026)</div>
@@ -1517,26 +1532,6 @@
     </div>
   </details>
 </div>
-<div class="pub">
-  <div class="t">Intangible Liabilities: firm-level data (1995–2025)</div>
-  <div class="meta">from <em>Intangible Liabilities</em> (Management Science, 2026) · updated method, applied to all years; covers Compustat-linked 10-K filers (192,143 firm-years, 20,173 firms) · release November 2026</div>
-  <div class="plinks"><a href="data/intangible-liabilities-firm-level.xlsx">Download</a></div>
-  <div class="finding"><b>Quarterly data</b> from 10-Q filings (1995 onward) are available on request; please get in touch if you are interested.</div>
-  <details class="res"><summary>Original vs. updated results (high-minus-low IL portfolio)</summary>
-    <div class="rwrap">
-      <a href="figures/intangible-liabilities-premium.webp" target="_blank" rel="noopener" title="Open full size">
-        <img class="rfig" src="figures/intangible-liabilities-premium.webp" width="1000" height="900" loading="lazy"
-             alt="Bar chart: the intangible liabilities premium. High-minus-low IL portfolio, percent per year, for the original paper method (1996–2021), the updated method (1996–2021), and the updated method extended to August 2026: excess return 4.35 (t = 2.49), 4.54 (t = 2.41), 4.59 (t = 2.51); CAPM alpha 4.89 (2.57), 5.17 (2.41), 4.90 (2.36); FF3 alpha 5.47 (3.24), 5.92 (3.08), 6.04 (3.39); FF6 alpha 3.45 (2.72), 3.88 (2.64), 4.97 (3.37).">
-      </a>
-    </div>
-  </details>
-</div>
-<div class="pub">
-  <div class="t">Intangible Liabilities: sentence-based measures by theme (1995–2025)</div>
-  <div class="meta">new measures from the same 10-Ks (192,143 firm-years) · release December 2026</div>
-  <div class="plinks"><a href="data/intangible-liabilities-themes.xlsx">Download</a></div>
-  <div class="press">A companion to the firm-level data above. Instead of counting IL words, it counts IL sentences, with a few hand-checked changes to the dictionary. It splits IL into three themes (litigation, regulatory/government and other), and it adds new IL (sentences not in the firm's previous 10-K) and IL in the Risk Factors section. It predicts later securities class actions and government cases somewhat better than the word count. Please read the README sheet in the file before use.</div>
-</div>
 <div class="pub" id="earnings-call-measures">
   <div class="t">Management non-answer measures and media coverage (firm-quarter)</div>
   <div class="meta">from <em>Management Disclosure and Media Coverage</em> (JFQA, 2026)</div>
@@ -1547,6 +1542,11 @@
     <p class="dn-cite">If you use these data, please cite: Boustanifar, H., and S. Mansouri (2026). Management Disclosure and Media Coverage. <em>Journal of Financial and Quantitative Analysis</em> 61(5), 2353–2391. <a href="https://doi.org/10.1017/S0022109026102634">doi:10.1017/S0022109026102634</a></p>
     <a class="dn-btn" href="https://sasanm.de/econlinguistics/#data" target="_blank" rel="noopener">Explore and download the data (Econlinguistics) →</a>
   </div>
+</div>
+<div class="pub" id="intangible-capital">
+  <div class="t">Intangible capital for Compustat firms (1950–2025): four measures in one file</div>
+  <div class="meta">our replications of Peters–Taylor, Iqbal et al., Eisfeldt–Papanikolaou, and Ewens–Peters–Wang, from <em>The Rise of Red Equity</em> · updated as new Compustat data arrive · release 2026-10-21</div>
+  <div class="plinks"><a href="https://www.dropbox.com/scl/fi/kdviq5kwlnudaqn75hho4/intangible_capital_20261021.zip?rlkey=g3izht8g8gk5qkzbcv5umqhwm&dl=0">Download (CSV)</a> · <a href="https://www.dropbox.com/scl/fi/rsqhny3cgugenmglf2iq5/README_intangible_capital_20261021.pdf?rlkey=ms78kzx94rc1bx26t9gu5p1nb&dl=0">README: variables, methods, replication checks, comparisons</a></div>
 </div>
 </section>
 
